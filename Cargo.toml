@@ -61,7 +61,7 @@ reqwest = { version = "0.13", default-features = false, features = ["rustls", "j
 libc = "0.2"
 
 # Builder pattern
-bon = "3.8"
+bon = "3.9"
 
 # Other
 url = "2"
